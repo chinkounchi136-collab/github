@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>私のホームページ</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        footer {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .my-button {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .my-button:hover {
+            background-color: #45a049;
+        }
+
+        img.profile {
+            width: 200px;
+            border-radius: 50%;
+            display: block;
+            margin: 20px auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ようこそ、私のホームページへ！</h1>
+    </header>
+
+    <nav>
+        <a href="#">ホーム</a>
+        <a href="#">プロフィール</a>
+        <a href="#">お問い合わせ</a>
+    </nav>
+
+    <main>
+        <h2>自己紹介</h2>
+        <img src="https://placekitten.com/300/300" alt="プロフィール画像" class="profile">
+        <p>こんにちは！これはGitHub Pagesで公開できるサンプルのホームページです。</p>
+
+        <h2>アクション</h2>
+        <button class="my-button" onclick="alert('ボタンがクリックされました！')">クリックしてね</button>
+    </main>
+
+    <footer>
+        &copy; 2025 私のホームページ
+    </footer>
+</body>
+</html>
